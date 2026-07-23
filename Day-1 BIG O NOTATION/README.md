@@ -208,6 +208,21 @@ The java program where the outer loop runs for n times and the inner loop execut
 **2 Hours** (10AM - 12PM)
 
 ---
+## What I learned:
+
+I learned about the different types of time complexity and space complexity with Big-O notation.
+
+---
+## Mistake corrected:
+
+Initially,I thought that all the nested loop follow O(n^2) complexity.Now,I found the difference between O(n log n) and O(n^2).
+
+---
+## Doubt or blocker:
+
+No doubts in time and space complexity.
+
+---
 
 ## ✅ Day 1 Status
 
