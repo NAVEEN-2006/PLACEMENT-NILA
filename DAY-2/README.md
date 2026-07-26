@@ -80,7 +80,7 @@ A new array stores the cumulative sum of the original array. Each element is cal
 
 # 🎥 Project / Career Task
 
-### Stock Profit Explanation (Under 2 Minutes)
+### Stock Profit Explanation 
 
 The problem is to find the maximum profit that can be earned by buying a stock on one day and selling it on a later day. We can make only one buy and one sell. If no profit is possible, return 0.
 Traverse the array once while keeping track of the minimum stock price seen so far. For each day's price, calculate the profit by subtracting the minimum price, and update the maximum profit if it is greater than the current maximum. This solves the problem efficiently in a single pass.
@@ -90,8 +90,6 @@ Traverse the array once while keeping track of the minimum stock price seen so f
 # 💼 Interview Question
 
 ## When is a prefix sum useful?
-
-**My Answer:**
 
 A prefix sum is useful when we need to calculate the sum of multiple ranges or subarrays efficiently. Instead of adding the elements repeatedly, we store cumulative sums once and use them to answer range sum queries quickly.
 
